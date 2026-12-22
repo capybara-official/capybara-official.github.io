@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10",
+  "updated_at": "2026-12-22",
   "title": "Capybara 永久地址",
   "notice": "官网打不开就打开 App 直接用。",
   "sites": [
@@ -27,14 +27,6 @@
   ],
   "subscription_help": "更新到最新版官方客户端会自动切换；用其他客户端的，登录官网点「一键导入」重新导入即可。",
   "contacts": [
-    {
-      "label": "Telegram 通知频道",
-      "url": "https://t.me/kapinet26"
-    },
-    {
-      "label": "Telegram 交流群",
-      "url": "https://t.me/kapinetpublic"
-    },
     {
       "label": "官方邮箱",
       "url": "mailto:official_capybara@proton.me",
