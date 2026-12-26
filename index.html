@@ -37,6 +37,7 @@
     .message { margin: 0; color: var(--muted); }
     .entry:not([data-state="testing"]) .message { color: var(--text); }
     .note { margin: -12px 0 0; color: var(--muted); font-size: 15px; }
+    .note a { color: inherit; }
     .go, .retry {
       display: flex; align-items: center; justify-content: center; width: 100%; min-height: 54px;
       padding: 0 20px; border: 0; border-radius: 14px; line-height: 1;
@@ -69,7 +70,7 @@
     <section class="entry" data-entry data-state="testing" aria-live="polite">
       <progress class="spinner" aria-label="正在寻找"></progress>
       <p class="message" data-message>正在找能打开的入口…</p>
-      <p class="note" data-note hidden>打开 App 直接用，或稍后再试</p>
+      <p class="note" data-note hidden>装了 App 的话直接打开用；没有的话过几分钟再试。一直打不开，请发邮件到 <a href="mailto:official_capybara@proton.me">official_capybara@proton.me</a></p>
       <a class="go" data-go href="#" rel="noreferrer" hidden>进入</a>
       <button class="retry" data-retry type="button" hidden>再试一次</button>
     </section>
